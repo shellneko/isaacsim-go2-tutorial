@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Logs & Checkpoints (keep exported policies in 05_isaac_sim_policy_deployment/models/)
+logs/
+outputs/
+wandb/
+*.tfevents*
+*.ckpt
+
+# Isaac Sim / Omniverse temporary caches
+.cache/
+*.kit.log
+kit_logs/
+
+# ROS 2 build artifacts
+install/
+build/
+log/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~

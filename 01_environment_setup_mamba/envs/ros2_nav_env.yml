@@ -1,0 +1,17 @@
+name: ros2_nav
+channels:
+  - https://prefix.dev/robostack-jazzy
+  - conda-forge
+dependencies:
+  - ros-jazzy-desktop
+  - ros-jazzy-navigation2
+  - ros-jazzy-nav2-bringup
+  - ros-jazzy-slam-toolbox
+  - ros-jazzy-teleop-twist-keyboard
+  - ros-jazzy-rmw-fastrtps-cpp
+  - ros-jazzy-rmw-cyclonedds-cpp
+  - ros-jazzy-tf2-tools
+  - ros-jazzy-robot-state-publisher
+  - ros-jazzy-pointcloud-to-laserscan
+  - matplotlib
+  - pillow

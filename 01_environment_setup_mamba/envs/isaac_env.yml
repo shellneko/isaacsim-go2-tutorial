@@ -1,0 +1,14 @@
+name: isaac
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - cmake
+  - pip:
+      - isaacsim[all,extscache]==6.1.0.0
+      - --extra-index-url https://pypi.nvidia.com
+      # PyTorch (cu128) と Isaac Lab v3.0.0-EA は
+      # インストール後に以下で導入します:
+      #   git clone --branch v3.0.0-EA https://github.com/isaac-sim/IsaacLab.git
+      #   cd IsaacLab && ./isaaclab.sh -i "rl[rsl-rl]"
